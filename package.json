@@ -1,0 +1,18 @@
+{
+  "name": "gui-mapper-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:scanner": "npm run dev --workspace=packages/scanner",
+    "dev:ui": "npm run dev --workspace=packages/ui",
+    "dev": "concurrently \"npm run dev:scanner\" \"npm run dev:ui\"",
+    "build": "npm run build --workspaces",
+    "install:all": "npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

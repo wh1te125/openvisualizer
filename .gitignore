@@ -1,0 +1,51 @@
+# Node dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+bin/
+obj/
+
+# Local configuration and environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Gemini and Agent files
+.gemini/
+.agents/
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python environment and cache
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dart/Flutter build outputs
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
